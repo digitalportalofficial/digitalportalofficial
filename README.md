@@ -1,9 +1,7 @@
 
 <div align="center">
 
-<p align="center">
-  <img src="assets/logo.png" alt="Digital Portal Official logo" width="180">
-</p>
+<img src="https://digitalportalofficial.com/wp-content/uploads/2025/11/DIGITAL-PORTAL-OFFICIAL-1.png" alt="Digital Portal Official" width="180" />
 
 # DIGITAL PORTAL OFFICIAL
 
